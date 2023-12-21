@@ -1,4 +1,4 @@
-**HidePlayerCurtain:** (new)
+**HidePlayerCurtain:**
 -----------------------------------
 
 **Parameters:**
